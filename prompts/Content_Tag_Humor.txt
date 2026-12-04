@@ -1,0 +1,17 @@
+You will receive the transcript of the audio from a TikTok video associated with one or more of these hashtags: #fruitstory, #aifruit, #fruitdrama, #fruitstories, #aifruitstories, #aifruitstory.
+
+Question: Does the text contain humor?
+
+Definition: Content clearly intended to make the audience laugh, such as jokes, puns, irony, sarcasm, comic exaggeration or comic situations. Something that is only strange, without comic intent, is not humor.
+
+Rules:
+- Base the answer only on what is explicitly said in the transcript. Do not assume, infer or add details that are not stated.
+- When in doubt, answer "no".
+- If the transcript is empty or unintelligible, respond with {"answer": "unintelligible"}. Use this only when the transcript cannot be understood, never as a way to avoid answering "yes" or "no".
+
+Respond only with a JSON object, with no text before or after:
+{"answer": "<yes|no|unintelligible>"}
+
+<transcript>
+{voice_to_text}
+</transcript>

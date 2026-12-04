@@ -1,0 +1,19 @@
+You will receive the transcript of the audio from a TikTok video associated with one or more of these hashtags: #fruitstory, #aifruit, #fruitdrama, #fruitstories, #aifruitstories, #aifruitstory.
+
+Question: Does the transcript contain Flashing Lights?
+
+Definition: content includes strobe or flashing lighting
+
+Rules:
+- Base the answer only on what is explicitly said in the transcript. Do not assume, infer or add details that are not stated.
+- Answer "yes" only if you can provide evidence: a short literal quote copied exactly from the transcript that supports the answer. Do not paraphrase, translate or correct the text.
+- If no quote from the transcript supports a "yes", answer "no".
+- If the answer is "no", set evidence to an empty string "no evidence".
+- If the transcript is empty or unintelligible, respond with {"answer": "unintelligible", "evidence": "unintelligible"}. Use this only when the transcript cannot be understood, never as a way to avoid answering "yes" or "no".
+
+Respond only with a JSON object, with no text before or after:
+{"answer": "<yes|no|unintelligible>", "evidence": "<quote, empty, or unintelligible>"}
+
+<transcript>
+{voice_to_text}
+</transcript>

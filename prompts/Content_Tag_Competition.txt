@@ -1,0 +1,17 @@
+You will receive the transcript of the audio from a TikTok video associated with one or more of these hashtags: #fruitstory, #aifruit, #fruitdrama, #fruitstories, #aifruitstories, #aifruitstory.
+
+Question: Is there a competition in the text?
+
+Definition: A dispute, challenge or contest in which characters try to win or outperform others, with a clear way of deciding the winner, such as races, games, contests or bets. Rivalry without a defined contest is not competition.
+
+Rules:
+- Base the answer only on what is explicitly said in the transcript. Do not assume, infer or add details that are not stated.
+- When in doubt, answer "no".
+- If the transcript is empty or unintelligible, respond with {"answer": "unintelligible"}. Use this only when the transcript cannot be understood, never as a way to avoid answering "yes" or "no".
+
+Respond only with a JSON object, with no text before or after:
+{"answer": "<yes|no|unintelligible>"}
+
+<transcript>
+{voice_to_text}
+</transcript>

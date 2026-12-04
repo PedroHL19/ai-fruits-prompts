@@ -1,0 +1,17 @@
+You will receive the transcript of the audio from a TikTok video associated with one or more of these hashtags: #fruitstory, #aifruit, #fruitdrama, #fruitstories, #aifruitstories, #aifruitstory.
+
+Question: Does a character go through a transformation in the text?
+
+Definition: A significant change in a character's identity, appearance or condition that happens within the text, whether physical, social (status or role) or behavioral. Fixed traits and passing emotions are not transformation.
+
+Rules:
+- Base the answer only on what is explicitly said in the transcript. Do not assume, infer or add details that are not stated.
+- When in doubt, answer "no".
+- If the transcript is empty or unintelligible, respond with {"answer": "unintelligible"}. Use this only when the transcript cannot be understood, never as a way to avoid answering "yes" or "no".
+
+Respond only with a JSON object, with no text before or after:
+{"answer": "<yes|no|unintelligible>"}
+
+<transcript>
+{voice_to_text}
+</transcript>

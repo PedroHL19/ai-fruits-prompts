@@ -1,11 +1,3 @@
-# Prompt - Main Topic
-
-**Model:** Qwen3-8B  
-**Used for:** extracting the main topic of each transcript (output: `main_topic`).
-
-## Full prompt
-
-```text
 Context
 You will receive the transcript of the audio from a TikTok video associated with one or more of these hashtags: #fruitstory, #aifruit, #fruitdrama, #fruitstories, #aifruitstories, #aifruitstory.
 
@@ -27,4 +19,3 @@ Input
 <transcript>
 {voice_to_text}
 </transcript>
-```

@@ -1,12 +1,3 @@
-# Prompt - Thematic Aggregation
-
-**Model:** GPT-6.2-sol-xhigh  
-**Used for:** grouping the 63 topic clusters into macrothemes (output: JSON with macrothemes, clusters, rationales and ambiguous assignments).  
-**Input data:** [`../data/clusters_input.json`](../data/clusters_input.json), the `{clusters_data}` used: for each of the 63 clusters, its `cluster_id`, `cluster_size`, 25 `representative_topics` (closest to the centroid) and 25 `random_topics`.
-
-## Full prompt
-
-````text
 You are an expert in thematic analysis, computational social science, and narrative content analysis. We are searching narrative patterns in AI-generated short-form videos on social media, particularly videos featuring anthropomorphic fruit characters, commonly known as AI Fruits. The spoken content of these videos was analyzed to identify main and secondary narrative topics. These topics were represented using semantic embeddings and grouped into 63 clusters through unsupervised clustering. Your task is to organize the 63 existing clusters into broader, semantically coherent macrothemes that capture the main narrative dimensions of the corpus.
 
 Each input cluster contains its identifier, size, representative topics, and randomly sampled topics.
@@ -68,4 +59,3 @@ Return only a valid JSON object following this structure:
 }
 
 Before returning the output, verify that all 63 input clusters have been assigned exactly once, that no cluster IDs have been invented, and that the resulting macrothemes are semantically coherent and sufficiently distinct from one another.
-````
