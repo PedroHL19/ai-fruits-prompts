@@ -1,12 +1,12 @@
-# Of Bananas and Strawberries: LLM Prompts
+# Of Bananas and Strawberries: Unpacking AI Fruit Narratives and Engagement on TikTok
 
-This repository contains the complete prompts used in the paper *Of Bananas and Strawberries: Unpacking AI Fruit Narratives and Engagement on TikTok*.
+This repository contains the complete prompts used in the submitted article currently under review in WebSci 2027.
 
 The two prompts below are presented as in the paper. The complete prompts, one file per task and category, are in the [`prompts/`](prompts/) folder.
 
 ---
 
-## LLM-based Transcript Analysis
+## Summary of LLM-based Transcript Analysis Prompts
 
 Model: Qwen3-8B.
 
@@ -56,7 +56,7 @@ Model: Qwen3-8B.
 
 ---
 
-## LLM-based Thematic Aggregation
+## Summary of LLM-based Thematic Aggregation
 
 Model: GPT-6.2-sol-xhigh.
 
